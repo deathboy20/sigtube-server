@@ -46,6 +46,9 @@ const defaultAllowedOrigins = [
   "http://localhost:5173",
    "http://localhost:5174",
     "http://localhost:5175",
+    "https://staging-sigtrack-admin-dashboard.vercel.app",
+    "https://sigtrack-admin-dashboard.vercel.app",
+    "https://sandbox-sigtrackweb.sigtrackapp.com",
 ];
 
 const allowedOrigins = process.env.CORS_ALLOWED_ORIGINS
